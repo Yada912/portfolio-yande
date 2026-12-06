@@ -122,6 +122,6 @@
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
   --hairline: 0.5pt;
 
-  /* Fine paper halftone grain overlay for tilted modular geometry */
-  --grain-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E");
+  /* Fine halftone grain pattern for tilted modular geometry (vector-clean, print-lightweight) */
+  --grain-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Ccircle cx='1.5' cy='1.5' r='0.6' fill='%23111111' fill-opacity='0.14'/%3E%3Ccircle cx='4.5' cy='4.5' r='0.5' fill='%23111111' fill-opacity='0.10'/%3E%3C/svg%3E");
 }

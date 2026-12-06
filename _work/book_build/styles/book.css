@@ -877,19 +877,9 @@ code {
 .cert-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 22%;
-}
-
-/* Privacy mask over certificate serial / third-party signature area */
-.cert-privacy-mask {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 3.5mm;
-  background: var(--ink);
-  opacity: 0.88;
+  object-fit: contain;
+  object-position: center;
+  background: #FAF9F6;
 }
 
 .mono-index-list {

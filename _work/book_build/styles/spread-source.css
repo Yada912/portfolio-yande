@@ -1,0 +1,39 @@
+/* ==========================================================================
+   Non-Bleed Single-Page Source for Spread Imposition (210mm x 297mm)
+   Activated via ?mode=spread so pypdf can impose (2,3)..(14,15) onto 420x297mm
+   with full-sheet #FAF9F6 paper and seamless p.12->p.13 gutter geometry.
+   ========================================================================== */
+
+@page {
+  size: 210mm 297mm;
+  margin: 0;
+}
+
+@page :left {
+  margin: 0;
+}
+
+@page :right {
+  margin: 0;
+}
+
+@page :first {
+  margin: 0;
+}
+
+@media print {
+  .page {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background: var(--paper);
+  }
+
+  .page.verso {
+    padding: 18mm 25mm 18mm 22mm;
+  }
+
+  .page.recto {
+    padding: 18mm 22mm 18mm 25mm;
+  }
+}

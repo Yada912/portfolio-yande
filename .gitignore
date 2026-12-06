@@ -8,5 +8,6 @@ _work/*
 !_work/book_build/
 !_work/book_build/**
 _work/book_build/node_modules/
+_work/book_build/processed_assets/
 _work/book_build/*.pdf
 _work/book_build/*.log

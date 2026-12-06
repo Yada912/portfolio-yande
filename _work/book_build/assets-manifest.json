@@ -243,7 +243,7 @@
       "open_defaults_applied": ["A3 (use BEST print assets; no product photos)", "B7 (no year printed; exclude non-Curhatorium batch files)"],
       "blocked_reason": null,
       "assets": [
-        { "asset_id": "A-11.1-08", "relative_path": "../../03_optimized_assets/P11/A-11.1-08__a4.svg", "role": "A4 print sheet / dieline", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-08", "relative_path": "../../03_optimized_assets/P11/A-11.1-08__a4.png", "role": "A4 print sheet / dieline", "credit": "Solo Packaging & Print Designer" },
         { "asset_id": "A-11.1-09", "relative_path": "../../03_optimized_assets/P11/A-11.1-09__box-part-mix.jpg", "role": "Structural box parts", "credit": "Solo Packaging & Print Designer" },
         { "asset_id": "A-11.1-12", "relative_path": "../../03_optimized_assets/P11/A-11.1-12__curhatorium-instructions.jpg", "role": "Instruction sheet", "credit": "Solo Packaging & Print Designer" },
         { "asset_id": "A-11.1-14", "relative_path": "../../03_optimized_assets/P11/A-11.1-14__curhatorium1i5b.jpg", "role": "Card sheet 1i5b", "credit": "Solo Packaging & Print Designer" },
