@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "brief_version": "v3",
+  "book_geometry": {
+    "page_count": 16,
+    "trim_mm": { "width": 210, "height": 297 },
+    "bleed_mm": { "width": 216, "height": 303, "offset": 3 },
+    "margins_mm": { "outer": 22, "inner": 25, "top": 18, "bottom": 18 },
+    "live_area_mm": { "width": 163, "height": 261 },
+    "grid": { "columns": 12, "column_width_mm": 9.92, "gutter_mm": 4 },
+    "spine_safe_zone_mm": 10
+  },
+  "fonts": [
+    { "family": "Plus Jakarta Sans", "role": "display", "path": "../../05_handoff/fonts/PlusJakartaSans[wght].ttf" },
+    { "family": "Plus Jakarta Sans", "role": "display-italic", "path": "../../05_handoff/fonts/PlusJakartaSans-Italic[wght].ttf" },
+    { "family": "Inter", "role": "body", "path": "../../05_handoff/fonts/Inter[opsz,wght].ttf" },
+    { "family": "Inter", "role": "body-italic", "path": "../../05_handoff/fonts/Inter-Italic[opsz,wght].ttf" },
+    { "family": "IBM Plex Mono", "role": "mono-regular", "path": "../../05_handoff/fonts/IBMPlexMono-Regular.ttf" },
+    { "family": "IBM Plex Mono", "role": "mono-medium", "path": "../../05_handoff/fonts/IBMPlexMono-Medium.ttf" },
+    { "family": "IBM Plex Mono", "role": "mono-semibold", "path": "../../05_handoff/fonts/IBMPlexMono-SemiBold.ttf" },
+    { "family": "IBM Plex Mono", "role": "mono-bold", "path": "../../05_handoff/fonts/IBMPlexMono-Bold.ttf" },
+    { "family": "IBM Plex Mono", "role": "mono-italic", "path": "../../05_handoff/fonts/IBMPlexMono-Italic.ttf" }
+  ],
+  "pages": [
+    {
+      "book_page": 1,
+      "side": "recto",
+      "content_id": "P01",
+      "section": "00 Index & Closing",
+      "accent": "#F59E0B",
+      "title": "Cover",
+      "folio": false,
+      "open_defaults_applied": ["B1 (brief positioning order)"],
+      "blocked_reason": null,
+      "assets": [
+        {
+          "asset_id": "A-01.1-01",
+          "relative_path": "../../03_optimized_assets/P01/A-01.1-01__a0-poster.jpg",
+          "role": "Cover hero crop (OcuScan A0 poster)",
+          "credit": "Team (his poster design)"
+        }
+      ]
+    },
+    {
+      "book_page": 2,
+      "side": "verso",
+      "content_id": "P02a",
+      "section": "00 Index & Closing",
+      "accent": "#F59E0B",
+      "title": "About",
+      "folio": true,
+      "open_defaults_applied": ["A1 (typographic, no headshot)", "B1 (brief positioning order)", "B2 (thread omitted)", "B4 (SMA 3 Denpasar / KIR 3 Trisma, no years)", "B5 (plain tone)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "QR-01", "relative_path": "../../03_optimized_assets/qr/QR-01_linkedin.svg", "role": "LinkedIn QR", "credit": "Generated" },
+        { "asset_id": "QR-02", "relative_path": "../../03_optimized_assets/qr/QR-02_github.svg", "role": "GitHub QR", "credit": "Generated" },
+        { "asset_id": "QR-03", "relative_path": "../../03_optimized_assets/qr/QR-03_email.svg", "role": "Email QR", "credit": "Generated" }
+      ]
+    },
+    {
+      "book_page": 3,
+      "side": "recto",
+      "content_id": "P02b",
+      "section": "00 Index & Closing",
+      "accent": "#F59E0B",
+      "title": "Index",
+      "folio": true,
+      "open_defaults_applied": [],
+      "blocked_reason": null,
+      "assets": []
+    },
+    {
+      "book_page": 4,
+      "side": "verso",
+      "content_id": "P03",
+      "section": "01 Engineering & Apps",
+      "accent": "#1D4ED8",
+      "title": "OcuScan (v1)",
+      "folio": true,
+      "open_defaults_applied": ["B11 (single mobile development line only)", "B14 (skip award-day group photos)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-03.1-02", "relative_path": "../../03_optimized_assets/P03/A-03.1-02__a0-poster.jpg", "role": "A0 competition poster", "credit": "Team of 4 (his poster design)" },
+        { "asset_id": "A-03.2-01", "relative_path": "../../03_optimized_assets/P03/A-03.2-01__gold-medal.jpg", "role": "GSIC 2026 Gold Medal", "credit": "Team of 4" },
+        { "asset_id": "A-03.3-01", "relative_path": "../../03_optimized_assets/P03/A-03.3-01__penghargaan-best-poster.jpg", "role": "GSIC 2026 Best Poster award", "credit": "Team of 4" },
+        { "asset_id": "A-03.S07", "relative_path": "../../03_optimized_assets/screens/ocuscan/A-03.S07__home_desktop_1440x900.png", "role": "Desktop landing UI", "credit": "Team of 4 (his web UI)" },
+        { "asset_id": "A-03.S11", "relative_path": "../../03_optimized_assets/screens/ocuscan/A-03.S11__scanner_desktop_1440x900.png", "role": "Desktop scanner UI", "credit": "Team of 4 (his web UI)" },
+        { "asset_id": "A-03.S08", "relative_path": "../../03_optimized_assets/screens/ocuscan/A-03.S08__home_mobile_390x844.png", "role": "Mobile landing UI", "credit": "Team of 4 (his web UI)" },
+        { "asset_id": "A-03.S02", "relative_path": "../../03_optimized_assets/screens/ocuscan/A-03.S02__chatbot_mobile_390x844.png", "role": "Mobile chatbot UI", "credit": "Team of 4 (his web UI)" }
+      ]
+    },
+    {
+      "book_page": 5,
+      "side": "recto",
+      "content_id": "P04",
+      "section": "01 Engineering & Apps",
+      "accent": "#1D4ED8",
+      "title": "Memoirs of Technoir",
+      "folio": true,
+      "open_defaults_applied": ["A7 (no Figma link)", "Skip A-04.S03 WEAK-dark-render; use chapter art instead"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-04.S02", "relative_path": "../../03_optimized_assets/screens/memoirs_of_technoir/A-04.S02__title-screen_mobile_824x1834.png", "role": "Title screen", "credit": "His prototype" },
+        { "asset_id": "A-04.S01", "relative_path": "../../03_optimized_assets/screens/memoirs_of_technoir/A-04.S01__prologue-story-reader_mobile_824x1834.png", "role": "Prologue story reader", "credit": "His prototype" },
+        { "asset_id": "A-04.3-13", "relative_path": "../../03_optimized_assets/P04/A-04.3-13__chapter1-recorder.jpg", "role": "Chapter 1 key art", "credit": "His prototype" },
+        { "asset_id": "A-04.3-15", "relative_path": "../../03_optimized_assets/P04/A-04.3-15__chapter3-tv.jpg", "role": "Chapter 3 key art", "credit": "His prototype" },
+        { "asset_id": "A-04.2-04", "relative_path": "../../03_optimized_assets/P04/A-04.2-04__manual1.jpg", "role": "Manual UI piece", "credit": "His prototype" },
+        { "asset_id": "A-04.3-02", "relative_path": "../../03_optimized_assets/P04/A-04.3-02__build.svg", "role": "Game UI icon", "credit": "His prototype" },
+        { "asset_id": "A-04.3-04", "relative_path": "../../03_optimized_assets/P04/A-04.3-04__lock.svg", "role": "Game UI icon", "credit": "His prototype" },
+        { "asset_id": "A-04.3-06", "relative_path": "../../03_optimized_assets/P04/A-04.3-06__menu-book.svg", "role": "Game UI icon", "credit": "His prototype" },
+        { "asset_id": "A-04.3-08", "relative_path": "../../03_optimized_assets/P04/A-04.3-08__play-arrow.svg", "role": "Game UI icon", "credit": "His prototype" },
+        { "asset_id": "A-04.3-10", "relative_path": "../../03_optimized_assets/P04/A-04.3-10__settings.svg", "role": "Game UI icon", "credit": "His prototype" },
+        { "asset_id": "A-04.3-12", "relative_path": "../../03_optimized_assets/P04/A-04.3-12__volume-up.svg", "role": "Game UI icon", "credit": "His prototype" }
+      ]
+    },
+    {
+      "book_page": 6,
+      "side": "verso",
+      "content_id": "P05",
+      "section": "01 Engineering & Apps",
+      "accent": "#1D4ED8",
+      "title": "Kirimin",
+      "folio": true,
+      "open_defaults_applied": ["A5 (use verified video stills A-05.V01, V09, V15 for mobile)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-05.3-01", "relative_path": "../../03_optimized_assets/P05/A-05.3-01__logo.svg", "role": "Kirimin logo", "credit": "Group (SI project)" },
+        { "asset_id": "A-05.1-01", "relative_path": "../../03_optimized_assets/P05/A-05.1-01__screenshot-2026-07-17-141500.jpg", "role": "Web screen", "credit": "Group (SI course, MidLogi)" },
+        { "asset_id": "A-05.1-08", "relative_path": "../../03_optimized_assets/P05/A-05.1-08__screenshot-2026-07-17-142029.jpg", "role": "Web screen", "credit": "Group (SI course, MidLogi)" },
+        { "asset_id": "A-05.1-15", "relative_path": "../../03_optimized_assets/P05/A-05.1-15__screenshot-2026-07-17-142158.jpg", "role": "Web screen", "credit": "Group (SI course, MidLogi)" },
+        { "asset_id": "A-05.V01", "relative_path": "../../03_optimized_assets/screens/kirimin_mobile_video_stills/A-05.V01__01-onboarding-new-user-15pct-390x844_mobile_390x844.png", "role": "Mobile onboarding still", "credit": "His own build (DPBP, kirimin-mobile)" },
+        { "asset_id": "A-05.V09", "relative_path": "../../03_optimized_assets/screens/kirimin_mobile_video_stills/A-05.V09__02-sender-kirim-flow-75pct-390x844_mobile_390x844.png", "role": "Mobile sender flow still", "credit": "His own build (DPBP, kirimin-mobile)" },
+        { "asset_id": "A-05.V15", "relative_path": "../../03_optimized_assets/screens/kirimin_mobile_video_stills/A-05.V15__03-driver-angkut-navigation-92pct-390x844_mobile_390x844.png", "role": "Mobile driver navigation still", "credit": "His own build (DPBP, kirimin-mobile)" }
+      ]
+    },
+    {
+      "book_page": 7,
+      "side": "recto",
+      "content_id": "P06",
+      "section": "01 Engineering & Apps",
+      "accent": "#1D4ED8",
+      "title": "Dies Natalis Unud 64",
+      "folio": true,
+      "open_defaults_applied": ["A4 (dies_natalis_extras empty: show attendance app + Dies iconograph/mark only)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-06.1-01", "relative_path": "../../03_optimized_assets/P06/A-06.1-01__dies-iconograph.svg", "role": "Official Dies iconograph (context)", "credit": "Official event identity" },
+        { "asset_id": "A-06.1-03", "relative_path": "../../03_optimized_assets/P06/A-06.1-03__logo-dies-hitam.svg", "role": "Official Dies mark (context)", "credit": "Official event identity" },
+        { "asset_id": "A-06.S01", "relative_path": "../../03_optimized_assets/screens/sistem_absen/A-06.S01__home_desktop_1440x900.png", "role": "Attendance desktop home", "credit": "IT team group repo" },
+        { "asset_id": "A-06.S03", "relative_path": "../../03_optimized_assets/screens/sistem_absen/A-06.S03__sertifikat_desktop_1440x900.png", "role": "Certificate lookup screen", "credit": "IT team group repo" },
+        { "asset_id": "A-06.S02", "relative_path": "../../03_optimized_assets/screens/sistem_absen/A-06.S02__home_mobile_390x844.png", "role": "Attendance mobile home", "credit": "IT team group repo" }
+      ]
+    },
+    {
+      "book_page": 8,
+      "side": "verso",
+      "content_id": "P07",
+      "section": "02 Spatial & AI Systems",
+      "accent": "#059669",
+      "title": "Spatial & AI Systems",
+      "folio": true,
+      "open_defaults_applied": ["Omit private CCTV repo link"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-07.1-01", "relative_path": "../../03_optimized_assets/P07/A-07.1-01__peta-optimasi-pentahapan-cctv-1.jpg", "role": "Phased rollout GIS map", "credit": "Group (team member)" },
+        { "asset_id": "A-07.1-02", "relative_path": "../../03_optimized_assets/P07/A-07.1-02__peta-persebaran-cctv-eksisting-1.jpg", "role": "Existing CCTV GIS map", "credit": "Group (team member)" },
+        { "asset_id": "A-07.1-03", "relative_path": "../../03_optimized_assets/P07/A-07.1-03__peta-usulan-lokasi-strategis-cctv-1.jpg", "role": "Proposed strategic CCTV GIS map", "credit": "Group (team member)" },
+        { "asset_id": "A-07.SF03", "relative_path": "../../03_optimized_assets/screens/flow_visualizer/A-07.SF03__home_desktop_1440x900.png", "role": "Flow Visualizer home", "credit": "RPL course project" },
+        { "asset_id": "A-07.SF01", "relative_path": "../../03_optimized_assets/screens/flow_visualizer/A-07.SF01__commander_desktop_1440x900.png", "role": "Flow Visualizer commander", "credit": "RPL course project" },
+        { "asset_id": "A-07.ST01", "relative_path": "../../03_optimized_assets/screens/central_trash_agent/A-07.ST01__dashboard_desktop_1440x900.png", "role": "Central Trash Agent dashboard", "credit": "Team lead (Tim Punya Dendam)" },
+        { "asset_id": "A-07.ST07", "relative_path": "../../03_optimized_assets/screens/central_trash_agent/A-07.ST07__planner_desktop_1440x900.png", "role": "Central Trash Agent planner", "credit": "Team lead (Tim Punya Dendam)" }
+      ]
+    },
+    {
+      "book_page": 9,
+      "side": "recto",
+      "content_id": "P08",
+      "section": "02 Spatial & AI Systems",
+      "accent": "#059669",
+      "title": "Web & Research Archive",
+      "folio": true,
+      "open_defaults_applied": ["A5 (MUSMA/PEMIRA portals text-only)", "B8 (neutral watermarking)", "B9 (measured CSV caption)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-08.C01", "relative_path": "../../03_optimized_assets/screens/watermark_charts/A-08.C01__chart1_psnr_per_video_alpha005.svg", "role": "PSNR measured chart", "credit": "His paper experiments" },
+        { "asset_id": "A-08.C02", "relative_path": "../../03_optimized_assets/screens/watermark_charts/A-08.C02__chart2_ssim_vs_alpha_per_video.svg", "role": "SSIM vs alpha measured chart", "credit": "His paper experiments" },
+        { "asset_id": "A-08.5-06", "relative_path": "../../03_optimized_assets/P08/A-08.5-06__map.svg", "role": "School tree map", "credit": "His design & database" },
+        { "asset_id": "A-08.6-01", "relative_path": "../../03_optimized_assets/P08/A-08.6-01__pdfpage-1.jpg", "role": "UNESCO visit resume poster", "credit": "His publication design" }
+      ]
+    },
+    {
+      "book_page": 10,
+      "side": "verso",
+      "content_id": "P09",
+      "section": "03 Visual & Event Design",
+      "accent": "#FF3B1D",
+      "title": "SENASTEK XIII & MUSSIC 2026",
+      "folio": true,
+      "open_defaults_applied": ["A6 (no SENASTEK programme book visual)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-09.2-07", "relative_path": "../../03_optimized_assets/P09/A-09.2-07__senastek-logo-color-on-light.svg", "role": "SENASTEK mark", "credit": "Design team member (not coordinator)" },
+        { "asset_id": "A-09.2-11", "relative_path": "../../03_optimized_assets/P09/A-09.2-11__senastek-logo-text-horizontal-color-on-light.svg", "role": "SENASTEK horizontal logotype", "credit": "Design team member (not coordinator)" },
+        { "asset_id": "A-09.3-01", "relative_path": "../../03_optimized_assets/P09/A-09.3-01__baliho.jpg", "role": "4x6 m billboard", "credit": "Design team member (not coordinator)" },
+        { "asset_id": "A-09.4-01", "relative_path": "../../03_optimized_assets/P09/A-09.4-01__backdrop-event-schedule.jpg", "role": "Schedule backdrop", "credit": "Design team member (not coordinator)" },
+        { "asset_id": "A-09.4-03", "relative_path": "../../03_optimized_assets/P09/A-09.4-03__spanduk-business-pitching.jpg", "role": "Event banner", "credit": "Design team member (not coordinator)" },
+        { "asset_id": "A-09.1-03", "relative_path": "../../03_optimized_assets/P09/A-09.1-03__coming-soon.jpg", "role": "MUSSIC coming soon post", "credit": "Coordinator (MUSSIC 2026)" },
+        { "asset_id": "A-09.1-10", "relative_path": "../../03_optimized_assets/P09/A-09.1-10__ketua-terpilih.jpg", "role": "MUSSIC elected chair post", "credit": "Coordinator (MUSSIC 2026)" },
+        { "asset_id": "A-09.1-16", "relative_path": "../../03_optimized_assets/P09/A-09.1-16__telah-terlaksana-cover-0.jpg", "role": "MUSSIC recap post", "credit": "Coordinator (MUSSIC 2026)" }
+      ]
+    },
+    {
+      "book_page": 11,
+      "side": "recto",
+      "content_id": "P10",
+      "section": "03 Visual & Event Design",
+      "accent": "#FF3B1D",
+      "title": "Committee Design 2025",
+      "folio": true,
+      "open_defaults_applied": [],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-10.2-01", "relative_path": "../../03_optimized_assets/P10/A-10.2-01__cover-filosofi-logo.jpg", "role": "PEMIRA logo philosophy cover", "credit": "Coordinator (PEMIRA 2025)" },
+        { "asset_id": "A-10.2-02", "relative_path": "../../03_optimized_assets/P10/A-10.2-02__filosofi-logo-s1.jpg", "role": "PEMIRA logo philosophy slide 1", "credit": "Coordinator (PEMIRA 2025)" },
+        { "asset_id": "A-10.2-04", "relative_path": "../../03_optimized_assets/P10/A-10.2-04__filosofi-logo-s2.jpg", "role": "PEMIRA logo philosophy slide 2", "credit": "Coordinator (PEMIRA 2025)" },
+        { "asset_id": "A-10.2-05", "relative_path": "../../03_optimized_assets/P10/A-10.2-05__filosofi-logo-s3.jpg", "role": "PEMIRA logo philosophy slide 3", "credit": "Coordinator (PEMIRA 2025)" },
+        { "asset_id": "A-10.1-01", "relative_path": "../../03_optimized_assets/P10/A-10.1-01__backdrop-musma.jpg", "role": "MUSMA 2025 backdrop", "credit": "Coordinator (MUSMA 2025)" },
+        { "asset_id": "A-10.2-07", "relative_path": "../../03_optimized_assets/P10/A-10.2-07__my-backdrop.jpg", "role": "PEMIRA 2025 backdrop", "credit": "Coordinator (PEMIRA 2025)" },
+        { "asset_id": "A-10.1-03", "relative_path": "../../03_optimized_assets/P10/A-10.1-03__comingsoonv0.jpg", "role": "MUSMA social post", "credit": "Coordinator (MUSMA 2025)" },
+        { "asset_id": "A-10.2-18", "relative_path": "../../03_optimized_assets/P10/A-10.2-18__h-h-pemilihan-umum-raya-fmipa-2025.jpg", "role": "PEMIRA social post", "credit": "Coordinator (PEMIRA 2025)" },
+        { "asset_id": "A-10.3-01", "relative_path": "../../03_optimized_assets/P10/A-10.3-01__baju-black-back-a.jpg", "role": "BAKSOS shirt mockup", "credit": "Coordinator (BAKSOS Inf. 2025)" },
+        { "asset_id": "A-10.3-03", "relative_path": "../../03_optimized_assets/P10/A-10.3-03__design-1.jpg", "role": "BAKSOS shirt graphic", "credit": "Coordinator (BAKSOS Inf. 2025)" }
+      ]
+    },
+    {
+      "book_page": 12,
+      "side": "verso",
+      "content_id": "P11",
+      "section": "03 Visual & Event Design",
+      "accent": "#FF3B1D",
+      "title": "Curhatorium",
+      "folio": true,
+      "open_defaults_applied": ["A3 (use BEST print assets; no product photos)", "B7 (no year printed; exclude non-Curhatorium batch files)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-11.1-08", "relative_path": "../../03_optimized_assets/P11/A-11.1-08__a4.svg", "role": "A4 print sheet / dieline", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-09", "relative_path": "../../03_optimized_assets/P11/A-11.1-09__box-part-mix.jpg", "role": "Structural box parts", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-12", "relative_path": "../../03_optimized_assets/P11/A-11.1-12__curhatorium-instructions.jpg", "role": "Instruction sheet", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-14", "relative_path": "../../03_optimized_assets/P11/A-11.1-14__curhatorium1i5b.jpg", "role": "Card sheet 1i5b", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-15", "relative_path": "../../03_optimized_assets/P11/A-11.1-15__curhatorium5i1b.jpg", "role": "Card sheet 5i1b", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-16", "relative_path": "../../03_optimized_assets/P11/A-11.1-16__i1b5-1.jpg", "role": "Insert sheet 1", "credit": "Solo Packaging & Print Designer" },
+        { "asset_id": "A-11.1-19", "relative_path": "../../03_optimized_assets/P11/A-11.1-19__i5b1-1.jpg", "role": "Insert sheet 2", "credit": "Solo Packaging & Print Designer" }
+      ]
+    },
+    {
+      "book_page": 13,
+      "side": "recto",
+      "content_id": "P12",
+      "section": "03 Visual & Event Design",
+      "accent": "#FF3B1D",
+      "title": "Community, Merch & Web Gallery",
+      "folio": true,
+      "open_defaults_applied": ["A5 (gallery_events text-only)", "B6 (personal project wording; no unconfirmed organization or logo)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-12.1-01", "relative_path": "../../03_optimized_assets/P12/A-12.1-01__backdrop-5-5x2-5m.jpg", "role": "Banjar 59 HUT backdrop", "credit": "His identity design" },
+        { "asset_id": "A-12.1-02", "relative_path": "../../03_optimized_assets/P12/A-12.1-02__banner-2x3m.jpg", "role": "Banjar 59 HUT banner", "credit": "His identity design" },
+        { "asset_id": "A-12.1-10", "relative_path": "../../03_optimized_assets/P12/A-12.1-10__nametag-9-3x13-5cm.jpg", "role": "Banjar 59 HUT name tag", "credit": "His identity design" },
+        { "asset_id": "A-12.1-11", "relative_path": "../../03_optimized_assets/P12/A-12.1-11__peta-area-full.svg", "role": "Banjar 59 HUT area map", "credit": "His identity design" },
+        { "asset_id": "A-12.2-11", "relative_path": "../../03_optimized_assets/P12/A-12.2-11__mockup-black1.jpg", "role": "KIR 3 jacket mockup", "credit": "His merch design" },
+        { "asset_id": "A-12.2-19", "relative_path": "../../03_optimized_assets/P12/A-12.2-19__kir-sticker.svg", "role": "KIR 3 sticker", "credit": "His merch design" },
+        { "asset_id": "A-12.2-21", "relative_path": "../../03_optimized_assets/P12/A-12.2-21__kir3-box1.svg", "role": "KIR 3 souvenir box", "credit": "His merch design" }
+      ]
+    },
+    {
+      "book_page": 14,
+      "side": "verso",
+      "content_id": "P13",
+      "section": "04 Photography & Honors",
+      "accent": "#F59E0B",
+      "title": "Event Photography Contact Sheet",
+      "folio": true,
+      "open_defaults_applied": ["A2 (placeholder grid; blocked until 12-16 user picks dropped)", "B10 (camera ownership awaiting confirmation)"],
+      "blocked_reason": "02_manual_drop_required/selected_photos_12_to_16/ is empty",
+      "assets": []
+    },
+    {
+      "book_page": 15,
+      "side": "recto",
+      "content_id": "P14",
+      "section": "04 Photography & Honors",
+      "accent": "#F59E0B",
+      "title": "Honors & Leadership",
+      "folio": true,
+      "open_defaults_applied": ["B12 (unconfirmed chair role omitted)", "Privacy mask applied to certificate number/name zone"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "A-14.1-01", "relative_path": "../../03_optimized_assets/P14/A-14.1-01__pdfpage-1.jpg", "role": "GSIC Gold Medal cert thumbnail", "credit": "Team award" },
+        { "asset_id": "A-14.2-01", "relative_path": "../../03_optimized_assets/P14/A-14.2-01__pdfpage-1.jpg", "role": "GSIC Best Poster cert thumbnail", "credit": "Team award" },
+        { "asset_id": "A-14.3-01", "relative_path": "../../03_optimized_assets/P14/A-14.3-01__pdfpage-1.jpg", "role": "IID 2022 Gold cert thumbnail", "credit": "Team award" },
+        { "asset_id": "A-14.5-01", "relative_path": "../../03_optimized_assets/P14/A-14.5-01__pdfpage-1.jpg", "role": "POSSI 2022 cert thumbnail", "credit": "Individual award" }
+      ]
+    },
+    {
+      "book_page": 16,
+      "side": "verso",
+      "content_id": "P15",
+      "section": "00 Index & Closing",
+      "accent": "#F59E0B",
+      "title": "Stack & Contact (Back Cover)",
+      "folio": false,
+      "open_defaults_applied": ["B3 (availability line omitted)"],
+      "blocked_reason": null,
+      "assets": [
+        { "asset_id": "QR-01", "relative_path": "../../03_optimized_assets/qr/QR-01_linkedin.svg", "role": "LinkedIn QR", "credit": "Generated" },
+        { "asset_id": "QR-02", "relative_path": "../../03_optimized_assets/qr/QR-02_github.svg", "role": "GitHub QR", "credit": "Generated" },
+        { "asset_id": "QR-03", "relative_path": "../../03_optimized_assets/qr/QR-03_email.svg", "role": "Email QR", "credit": "Generated" }
+      ]
+    }
+  ]
+}

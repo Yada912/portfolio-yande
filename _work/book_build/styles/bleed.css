@@ -1,0 +1,55 @@
+/* ==========================================================================
+   3mm Print Bleed Variant (216mm x 303mm per page; content offset +3mm)
+   Activated via ?bleed=1 in browser or included by the Phase 2 print renderer.
+   ========================================================================== */
+
+@page {
+  size: 216mm 303mm;
+  margin: 0;
+}
+
+@page :left {
+  margin: 0;
+}
+
+@page :right {
+  margin: 0;
+}
+
+@page :first {
+  margin: 0;
+}
+
+@media print {
+  .page {
+    width: 216mm;
+    height: 303mm;
+    overflow: hidden;
+    background: var(--paper);
+  }
+
+  .page.verso {
+    padding: 21mm 28mm 21mm 25mm; /* 18+3, 25+3, 18+3, 22+3 */
+  }
+
+  .page.recto {
+    padding: 21mm 25mm 21mm 28mm; /* 18+3, 22+3, 18+3, 25+3 */
+  }
+}
+
+@media screen {
+  .page {
+    width: 216mm;
+    height: 303mm;
+    outline: 1px dashed rgba(255, 59, 29, 0.55);
+    outline-offset: -3mm;
+  }
+
+  .page.verso {
+    padding: 21mm 28mm 21mm 25mm;
+  }
+
+  .page.recto {
+    padding: 21mm 25mm 21mm 28mm;
+  }
+}

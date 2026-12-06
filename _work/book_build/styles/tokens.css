@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Portfolio Brief v3 — Design Tokens & Local OFL Font Declarations
+   Art direction: "Businessweek × Flimsy Modular"
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../../../05_handoff/fonts/PlusJakartaSans[wght].ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../../../05_handoff/fonts/PlusJakartaSans-Italic[wght].ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../../../05_handoff/fonts/Inter[opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../../../05_handoff/fonts/Inter-Italic[opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('../../../05_handoff/fonts/IBMPlexMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('../../../05_handoff/fonts/IBMPlexMono-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('../../../05_handoff/fonts/IBMPlexMono-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('../../../05_handoff/fonts/IBMPlexMono-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('../../../05_handoff/fonts/IBMPlexMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Paper & Ink */
+  --paper: #FAF9F6;
+  --paper-desk: #E4E1DA;
+  --ink: #111111;
+  --frame: #18181B;
+  --muted: #52525B;
+  --rule-soft: rgba(24, 24, 27, 0.22);
+
+  /* Four-Discipline Accent System (100% shapes/folios + 8% tint containers) */
+  --accent-00: #F59E0B;
+  --tint-00: rgba(245, 158, 11, 0.08);
+
+  --accent-01: #1D4ED8;
+  --tint-01: rgba(29, 78, 216, 0.08);
+
+  --accent-02: #059669;
+  --tint-02: rgba(5, 150, 105, 0.08);
+
+  --accent-03: #FF3B1D;
+  --tint-03: rgba(255, 59, 29, 0.08);
+
+  --accent-04: #F59E0B;
+  --tint-04: rgba(245, 158, 11, 0.08);
+
+  /* Active section defaults (overridden per .section-0X) */
+  --section-accent: var(--accent-00);
+  --section-tint: var(--tint-00);
+
+  /* Book Geometry (A4 Portrait, Mirrored) */
+  --page-w: 210mm;
+  --page-h: 297mm;
+  --bleed: 3mm;
+  --margin-outer: 22mm;
+  --margin-inner: 25mm;
+  --margin-tb: 18mm;
+  --live-w: 163mm; /* 210 - 22 - 25 */
+  --live-h: 261mm; /* 297 - 18 - 18 */
+  --col-gap: 4mm;  /* 12 cols * ~9.92mm + 11 * 4mm = 163mm */
+  --spine-safe: 10mm;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --hairline: 0.5pt;
+
+  /* Fine paper halftone grain overlay for tilted modular geometry */
+  --grain-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E");
+}

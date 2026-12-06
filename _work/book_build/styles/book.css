@@ -1,0 +1,957 @@
+/* ==========================================================================
+   Portfolio Brief v3 — 16-Page A4 Book Layout & Swiss Editorial System
+   Mirrored Margins | 12-Column Grid | Spine Safe Zone | Flimsy Modular
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* CSS Paged Media — Standard Trim (210mm x 297mm) */
+@page {
+  size: 210mm 297mm;
+}
+
+@page :left {
+  margin: 18mm 25mm 18mm 22mm;
+}
+
+@page :right {
+  margin: 18mm 22mm 18mm 25mm;
+}
+
+@page :first {
+  margin: 18mm 22mm 18mm 25mm;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 9pt;
+  line-height: 1.46;
+  -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.link-inline {
+  text-decoration: underline;
+  text-decoration-thickness: 0.5pt;
+  text-underline-offset: 2px;
+}
+
+/* Section Accent Scoping */
+.section-00 { --section-accent: var(--accent-00); --section-tint: var(--tint-00); }
+.section-01 { --section-accent: var(--accent-01); --section-tint: var(--tint-01); }
+.section-02 { --section-accent: var(--accent-02); --section-tint: var(--tint-02); }
+.section-03 { --section-accent: var(--accent-03); --section-tint: var(--tint-03); }
+.section-04 { --section-accent: var(--accent-04); --section-tint: var(--tint-04); }
+
+/* ==========================================================================
+   Screen Facing-Spread Desk View
+   ========================================================================== */
+@media screen {
+  body {
+    background: var(--paper-desk);
+    padding: 56px 24px 72px;
+  }
+
+  .book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    max-width: calc(420mm + 48px);
+    margin: 0 auto;
+  }
+
+  .spread {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+  }
+
+  /* Cover (p.1) sits on the right alone; Back cover (p.16) on the left alone */
+  .spread--cover-right {
+    padding-left: 210mm;
+  }
+
+  .spread--cover-left {
+    padding-right: 210mm;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    background: var(--paper);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 12px 34px rgba(17, 17, 17, 0.14);
+    flex: 0 0 210mm;
+  }
+
+  .page.verso {
+    padding: 18mm 25mm 18mm 22mm;
+    border-right: 1px solid rgba(17, 17, 17, 0.12);
+  }
+
+  .page.recto {
+    padding: 18mm 22mm 18mm 25mm;
+  }
+
+  /* Subtle central spine shadow on screen spreads */
+  .spread--facing .page.verso::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 10mm;
+    background: linear-gradient(to left, rgba(17, 17, 17, 0.06), transparent);
+    pointer-events: none;
+    z-index: 40;
+  }
+
+  .spread--facing .page.recto::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 10mm;
+    background: linear-gradient(to right, rgba(17, 17, 17, 0.05), transparent);
+    pointer-events: none;
+    z-index: 40;
+  }
+
+  /* Screen-only inspection toolbar */
+  .screen-toolbar {
+    position: fixed;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 14px;
+    background: rgba(17, 17, 17, 0.92);
+    color: #FAF9F6;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    border: 1px solid #18181B;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  }
+
+  .screen-toolbar button {
+    appearance: none;
+    background: transparent;
+    color: #FAF9F6;
+    border: 1px solid rgba(250, 249, 246, 0.35);
+    padding: 3px 8px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .screen-toolbar button.is-active {
+    background: var(--accent-00);
+    color: var(--ink);
+    border-color: var(--accent-00);
+    font-weight: 600;
+  }
+
+  /* Optional inspection overlays */
+  body.show-grid .page-live::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 50;
+    background-image: repeating-linear-gradient(
+      to right,
+      rgba(29, 78, 216, 0.09) 0,
+      rgba(29, 78, 216, 0.09) 9.9167mm,
+      transparent 9.9167mm,
+      transparent 13.9167mm
+    );
+  }
+
+  body.show-spine .page.verso::before {
+    content: 'SPINE SAFE 10MM';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 10mm;
+    background: rgba(255, 59, 29, 0.14);
+    border-left: 1px dashed #FF3B1D;
+    writing-mode: vertical-rl;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 6.5pt;
+    color: #FF3B1D;
+    pointer-events: none;
+    z-index: 55;
+  }
+
+  body.show-spine .page.recto::before {
+    content: 'SPINE SAFE 10MM';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 10mm;
+    background: rgba(255, 59, 29, 0.14);
+    border-right: 1px dashed #FF3B1D;
+    writing-mode: vertical-rl;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 6.5pt;
+    color: #FF3B1D;
+    pointer-events: none;
+    z-index: 55;
+  }
+}
+
+/* ==========================================================================
+   Print Pagination (Standard 210mm x 297mm Trim)
+   ========================================================================== */
+@media print {
+  body {
+    background: var(--paper);
+  }
+
+  .screen-toolbar {
+    display: none !important;
+  }
+
+  .book,
+  .spread {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page {
+    width: 163mm;
+    height: 261mm;
+    position: relative;
+    background: var(--paper);
+    overflow: visible;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .spread:last-of-type .page:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
+
+/* ==========================================================================
+   Page Live Area, Running Headers & Outer-Corner Tabular Folios
+   ========================================================================== */
+.page-live {
+  position: relative;
+  width: 163mm;
+  height: 261mm;
+  display: flex;
+  flex-direction: column;
+  z-index: 5;
+}
+
+.running-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 2.2mm;
+  margin-bottom: 4.5mm;
+  border-bottom: var(--hairline) solid var(--frame);
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.page.verso .running-header {
+  justify-content: flex-start;
+  gap: 3.5mm;
+}
+
+.page.recto .running-header {
+  justify-content: flex-end;
+  gap: 3.5mm;
+}
+
+.rh-chip {
+  display: inline-block;
+  width: 2.6mm;
+  height: 2.6mm;
+  background: var(--section-accent);
+  flex-shrink: 0;
+}
+
+.rh-muted {
+  color: var(--muted);
+}
+
+.page-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+}
+
+.page-folio {
+  margin-top: auto;
+  padding-top: 2.2mm;
+  border-top: var(--hairline) solid var(--frame);
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.page.verso .page-folio {
+  justify-content: flex-start;
+  gap: 3.5mm;
+}
+
+.page.recto .page-folio {
+  justify-content: flex-end;
+  gap: 3.5mm;
+}
+
+.folio-num {
+  font-weight: 700;
+  color: var(--ink);
+  padding: 0.7mm 2mm;
+  background: var(--section-accent);
+}
+
+.section-01 .folio-num,
+.section-02 .folio-num,
+.section-03 .folio-num {
+  color: #FFFFFF;
+}
+
+.folio-label {
+  color: var(--muted);
+}
+
+/* Section Opener Top Drop (~20-25% down the page on openers) */
+.opener-drop {
+  padding-top: 14mm;
+}
+
+/* ==========================================================================
+   12-Column Swiss Grid (163mm live width -> 9.92mm cols, 4mm gutters)
+   ========================================================================== */
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 4mm;
+  row-gap: 3.5mm;
+  align-items: start;
+}
+
+.span-1 { grid-column: span 1; }
+.span-2 { grid-column: span 2; }
+.span-3 { grid-column: span 3; }
+.span-4 { grid-column: span 4; }
+.span-5 { grid-column: span 5; }
+.span-6 { grid-column: span 6; }
+.span-7 { grid-column: span 7; }
+.span-8 { grid-column: span 8; }
+.span-9 { grid-column: span 9; }
+.span-10 { grid-column: span 10; }
+.span-11 { grid-column: span 11; }
+.span-12 { grid-column: span 12; }
+
+/* ==========================================================================
+   Editorial Typography & Metadata Bars
+   ========================================================================== */
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--section-accent);
+  margin: 0 0 1.8mm;
+}
+
+.section-00 .kicker,
+.section-04 .kicker {
+  color: var(--ink);
+  border-left: 2.5pt solid var(--accent-00);
+  padding-left: 2mm;
+}
+
+h1.display-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 28pt;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  margin: 0 0 3mm;
+  color: var(--ink);
+}
+
+h2.page-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 18pt;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0 0 2.5mm;
+  color: var(--ink);
+}
+
+h3.block-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 11pt;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  margin: 0 0 1.5mm;
+  color: var(--ink);
+}
+
+.lead-copy {
+  font-family: var(--font-body);
+  font-size: 9.2pt;
+  line-height: 1.46;
+  margin: 0 0 2.5mm;
+  color: var(--ink);
+}
+
+.copy {
+  font-family: var(--font-body);
+  font-size: 8.3pt;
+  line-height: 1.42;
+  margin: 0 0 2mm;
+  color: var(--ink);
+}
+
+.copy strong {
+  font-weight: 600;
+}
+
+.copy-label {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 0.6mm;
+}
+
+.meta-bar {
+  border-top: var(--hairline) solid var(--frame);
+  border-bottom: var(--hairline) solid var(--frame);
+  padding: 1.6mm 0;
+  margin: 0 0 3mm;
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  line-height: 1.35;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5mm 4mm;
+}
+
+.meta-tag {
+  display: inline-block;
+  padding: 0.5mm 1.8mm;
+  background: var(--section-tint);
+  border: var(--hairline) solid var(--frame);
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   "Flimsy Modular" Backing Geometry vs. Strictly Level Content Frames
+   ========================================================================== */
+.mat-stage {
+  position: relative;
+}
+
+/* Tilted mats, corner tabs, and badges ONLY */
+.mat {
+  position: absolute;
+  background: var(--section-accent);
+  background-image: var(--grain-svg);
+  mix-blend-mode: multiply;
+  opacity: 0.16;
+  transform: rotate(-2deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.mat--strong {
+  opacity: 0.9;
+  mix-blend-mode: normal;
+}
+
+.mat--tint {
+  background: var(--section-tint);
+  border: var(--hairline) solid var(--section-accent);
+  opacity: 1;
+  mix-blend-mode: normal;
+}
+
+.badge-arc {
+  position: absolute;
+  border-radius: 999px;
+  background: var(--section-accent);
+  background-image: var(--grain-svg);
+  mix-blend-mode: multiply;
+  transform: rotate(2.5deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.corner-tab {
+  display: inline-block;
+  padding: 1mm 2.4mm;
+  background: var(--section-accent);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  transform: rotate(-1.5deg);
+  box-shadow: 2px 2px 0 rgba(17, 17, 17, 0.16);
+}
+
+.section-00 .corner-tab,
+.section-04 .corner-tab {
+  color: var(--ink);
+}
+
+/* ALL content frames MUST stay strictly level at 0deg */
+.frame {
+  position: relative;
+  z-index: 3;
+  border: 1px solid var(--frame);
+  background: #FFFFFF;
+  transform: none !important;
+  overflow: hidden;
+}
+
+.frame--tint {
+  background: var(--section-tint);
+  border: 1px solid var(--frame);
+}
+
+.frame--paper {
+  background: var(--paper);
+}
+
+.frame img,
+.frame svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: none !important;
+}
+
+.img-contain {
+  object-fit: contain;
+}
+
+.img-cover {
+  object-fit: cover;
+}
+
+.caption {
+  font-family: var(--font-mono);
+  font-size: 6.8pt;
+  line-height: 1.28;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-top: 1.2mm;
+}
+
+.caption strong {
+  color: var(--ink);
+}
+
+.repo-links {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  line-height: 1.4;
+  color: var(--ink);
+  margin-top: 1.5mm;
+  word-break: break-word;
+}
+
+/* ==========================================================================
+   Page-Specific Editorial Compositions
+   ========================================================================== */
+
+/* P01 Cover */
+.cover-wrap {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.cover-arc {
+  width: 72mm;
+  height: 72mm;
+  top: -12mm;
+  right: -14mm;
+  opacity: 0.92;
+  transform: rotate(3deg);
+}
+
+.cover-hero-box {
+  height: 132mm;
+  margin-top: 4mm;
+}
+
+/* P02a About & P02b Index */
+.facts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.2pt;
+  margin-top: 2mm;
+}
+
+.facts-table th,
+.facts-table td {
+  border-top: var(--hairline) solid var(--frame);
+  padding: 2mm 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.facts-table th {
+  width: 32%;
+  font-family: var(--font-mono);
+  font-size: 7.2pt;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.qr-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3mm;
+  margin-top: 3mm;
+}
+
+.qr-card {
+  border: 1px solid var(--frame);
+  background: var(--tint-00);
+  padding: 2mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5mm;
+}
+
+.qr-card img {
+  width: 17mm;
+  height: 17mm;
+  display: block;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.index-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 4mm;
+}
+
+.index-table th {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  text-align: left;
+  padding: 2mm 0;
+  border-bottom: 1px solid var(--frame);
+}
+
+.index-table td {
+  padding: 4.5mm 0;
+  border-bottom: var(--hairline) solid var(--frame);
+  vertical-align: top;
+}
+
+.index-num {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 9pt;
+  display: inline-flex;
+  align-items: center;
+  gap: 2mm;
+}
+
+.chip {
+  display: inline-block;
+  width: 3.2mm;
+  height: 3.2mm;
+}
+
+.chip--01 { background: var(--accent-01); }
+.chip--02 { background: var(--accent-02); }
+.chip--03 { background: var(--accent-03); }
+.chip--04 { background: var(--accent-04); }
+.chip--00 { background: var(--ink); }
+
+.index-pp {
+  font-family: var(--font-mono);
+  font-size: 8.2pt;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* P04 Memoirs UI strip */
+.icon-strip {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2mm;
+  padding: 2mm;
+  border: 1px solid var(--frame);
+  background: var(--tint-01);
+}
+
+.icon-strip img {
+  width: 100%;
+  height: 6.5mm;
+  object-fit: contain;
+}
+
+/* P05 Kirim <-> Angkut Diagram */
+.diagram-box {
+  border: 1px solid var(--frame);
+  background: var(--tint-01);
+  padding: 2.5mm;
+}
+
+/* P08 UNESCO table */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 6.6pt;
+  line-height: 1.25;
+}
+
+.data-table th,
+.data-table td {
+  border-bottom: var(--hairline) solid var(--rule-soft);
+  padding: 1.1mm 1.5mm;
+  text-align: left;
+}
+
+.data-table th {
+  border-bottom: 1px solid var(--frame);
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* P11 -> P12 Curhatorium Planned Gutter-Crossing Mat */
+.gutter-bridge-left {
+  position: absolute;
+  top: 24mm;
+  bottom: 24mm;
+  left: 52mm;
+  right: -28mm; /* crosses into inner spine gutter on p.12 */
+  background: var(--accent-03);
+  background-image: var(--grain-svg);
+  opacity: 0.14;
+  transform: rotate(-1.6deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.gutter-bridge-right {
+  position: absolute;
+  top: 26mm;
+  bottom: 26mm;
+  left: -28mm; /* receives geometry from p.12 across spine on p.13 */
+  width: 48mm;
+  background: var(--accent-03);
+  background-image: var(--grain-svg);
+  opacity: 0.12;
+  transform: rotate(-1.6deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* P13 Photography Contact Sheet Placeholder */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+}
+
+.contact-slot {
+  aspect-ratio: 4 / 3;
+  border: 1px dashed var(--frame);
+  background: var(--tint-04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2mm;
+  font-family: var(--font-mono);
+  font-size: 6.5pt;
+  color: var(--muted);
+}
+
+.contact-slot__id {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* P14 Honors & Leadership */
+.award-card {
+  border: 1px solid var(--frame);
+  background: var(--tint-04);
+  padding: 2.2mm;
+  display: grid;
+  grid-template-columns: 20mm 1fr;
+  gap: 2.5mm;
+  align-items: center;
+}
+
+.cert-thumb {
+  width: 20mm;
+  height: 15mm;
+  position: relative;
+  border: 1px solid var(--frame);
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.cert-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+/* Privacy mask over certificate serial / third-party signature area */
+.cert-privacy-mask {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3.5mm;
+  background: var(--ink);
+  opacity: 0.88;
+}
+
+.mono-index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 6.8pt;
+  line-height: 1.38;
+}
+
+.mono-index-list li {
+  padding: 1.1mm 0;
+  border-bottom: var(--hairline) solid var(--rule-soft);
+}
+
+/* P15 Back Cover */
+.backcover-wrap {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3mm 6mm;
+  margin-top: 3mm;
+}
+
+.stack-item {
+  border-top: var(--hairline) solid var(--frame);
+  padding-top: 2mm;
+}
+
+.stack-item__k {
+  font-family: var(--font-mono);
+  font-size: 7.2pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 1mm;
+}
+
+.stack-item__v {
+  font-family: var(--font-body);
+  font-size: 8.4pt;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+/* Helper spacing */
+.mt-1 { margin-top: 1.5mm; }
+.mt-2 { margin-top: 3mm; }
+.mt-3 { margin-top: 4.5mm; }
+.mb-1 { margin-bottom: 1.5mm; }
+.mb-2 { margin-bottom: 3mm; }
+.p-2 { padding: 2.5mm; }
+.box-muted {
+  border: 1px solid var(--frame);
+  background: var(--section-tint);
+  padding: 2.5mm 3mm;
+}
